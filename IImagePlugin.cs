@@ -13,6 +13,11 @@
         public List<string> AlternativesImages;
 
         /// <summary>
+        /// Optional base64 PNG layers in background-to-foreground order. When set, the host imports each as a separate image track.
+        /// </summary>
+        public List<string>? LayerImages { get; set; }
+
+        /// <summary>
         /// True of false, based on operation status
         /// </summary>
         public bool Success;
